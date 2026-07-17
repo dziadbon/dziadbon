@@ -1,16 +1,17 @@
-## Hi there 👋
+# 💫 About Me:
+👋 Hey, I'm Asrin (dziadbon)<br><br>Computer Engineering student | Developer | System Builder<br><br>I build software, manage infrastructure, and explore how complex systems work.<br><br>🚀 About Me<br><br>I enjoy creating projects that combine software, automation, and infrastructure. From game servers to backend services, I like turning ideas into functional systems.<br><br>Currently working with:<br><br>⚡ Backend development<br>⚡ Minecraft server architecture<br>⚡ Linux & server management<br>⚡ Automation tools<br>⚡ Self-built bots for personal use<br>⚡ Web technologies<br>⚡ Database systems<br><br>🎯 My Goal<br><br>To design reliable and scalable systems while continuously improving as a software engineer.<br><br>I like rebuilding, optimizing, and learning how every layer of a system works.<br><br>🛠️ Stack<br><br>Java • C++ • Python • JavaScript  <br>Node.js • MySQL • Linux • Git  <br>APIs • Networking • Server Management<br><br>🎓 Computer Engineering @ University of Trento 🇮🇹<br><br>Better than yesterday, better with every build.<br><br>📬 Get In Touch<br><br>📧 Email: hermescraftnetwork@gmail.com <br>💬 Discord: 9q7b<br><br>Open to discussing projects, collaborations, and new ideas.
 
-<!--
-**dziadbon/dziadbon** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
-Here are some ideas to get you started:
+## 🌐 Socials:
+[![Discord](https://img.shields.io/badge/Discord-%237289DA.svg?logo=discord&logoColor=white)](https://discord.gg/https://discord.gg/4Jb2D2RhyE) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:hermescraftnetwork@gmail.com) 
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+# 💻 Tech Stack:
+![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Lua](https://img.shields.io/badge/lua-%232C2D72.svg?style=for-the-badge&logo=lua&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![PowerShell](https://img.shields.io/badge/PowerShell-%235391FE.svg?style=for-the-badge&logo=powershell&logoColor=white) ![Windows Terminal](https://img.shields.io/badge/Windows%20Terminal-%234D4D4D.svg?style=for-the-badge&logo=windows-terminal&logoColor=white) ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=Cloudflare&logoColor=white) ![Oracle](https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white) ![JavaFX](https://img.shields.io/badge/javafx-%23FF0000.svg?style=for-the-badge&logo=javafx&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
+# 📊 GitHub Stats:
+![](https://github-readme-stats.shion.dev/api?username=dziadbon&theme=aura&hide_border=false&include_all_commits=false&count_private=false)<br/>
+![](https://streak-stats.demolab.com/?user=dziadbon&theme=aura&hide_border=false)<br/>
+![](https://github-readme-stats.shion.dev/api/top-langs/?username=dziadbon&theme=aura&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+
+---
+[![](https://komarev.com/ghpvc/?username=dziadbon&icon=0&color=0)](https://visitcount.itsvg.in)
+
